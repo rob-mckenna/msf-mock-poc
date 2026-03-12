@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MockBackendApi/MockBackendApi.csproj" />
+    <Project Path="src/MockMcpServer/MockMcpServer.csproj" />
+    <Project Path="src/SimpleAgent/SimpleAgent.csproj" />
+  </Folder>
+</Solution>

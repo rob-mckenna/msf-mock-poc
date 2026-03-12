@@ -1,0 +1,40 @@
+# Build output
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor
+.vscode/
+.idea/
+.vs/
+.vscode-test/
+.history/
+
+# Environment and local settings
+.env
+.env.*
+!.env.example
+
+# Test and coverage
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
